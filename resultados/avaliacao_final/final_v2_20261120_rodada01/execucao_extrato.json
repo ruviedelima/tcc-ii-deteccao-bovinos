@@ -1,0 +1,32 @@
+{
+  "finalidade": "avaliacao_final_teste_reservado",
+  "status": "concluida",
+  "ids": [
+    "IMG_038",
+    "IMG_039",
+    "IMG_040",
+    "IMG_041",
+    "IMG_042",
+    "IMG_043",
+    "IMG_044",
+    "IMG_045",
+    "IMG_046",
+    "IMG_047",
+    "IMG_048",
+    "IMG_049",
+    "IMG_050",
+    "IMG_051",
+    "IMG_052"
+  ],
+  "inicio_utc": "2026-11-20T19:05:37.494303+00:00",
+  "fim_utc": "2026-11-20T19:06:07.663882+00:00",
+  "versoes": {
+    "python": "3.11.9",
+    "Pillow": "11.3.0",
+    "numpy": "2.4.2",
+    "opencv-python": "4.13.0.92"
+  },
+  "raio_px": 30,
+  "variante": "claros_v2_geometria",
+  "sha256_execucao_original": "a6ccb52a750b88a1117c76119fdb5affdc436ce7f0df959491bf6d07e3f3959b"
+}

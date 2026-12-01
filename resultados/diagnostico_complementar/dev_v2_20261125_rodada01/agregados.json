@@ -1,0 +1,14 @@
+{
+  "imagens": 37,
+  "contagem_manual_total": 739,
+  "contagem_automatica_total": 998,
+  "vp": 646,
+  "fp": 352,
+  "fn": 93,
+  "precisao": 0.6472945891783567,
+  "revocacao": 0.8741542625169147,
+  "f1": 0.743811168681635,
+  "erro_absoluto_dos_totais": 259,
+  "soma_erros_absolutos": 295,
+  "mae": 7.972972972972973
+}

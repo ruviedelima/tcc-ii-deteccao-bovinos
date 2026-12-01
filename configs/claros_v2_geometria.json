@@ -1,0 +1,8 @@
+{
+  "variante": "claros_v2_geometria",
+  "configuracao_segmentacao": "configs/detector_claros_v1.json",
+  "comprimento_min_px": 25,
+  "raio_interno_min_px": 5,
+  "centro": "centroide",
+  "tolerancia_diagnostica_px": 30
+}

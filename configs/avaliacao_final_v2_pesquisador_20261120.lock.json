@@ -1,0 +1,70 @@
+{
+  "variante": "claros_v2_geometria",
+  "estado": "autorizado_pelo_pesquisador",
+  "raio_associacao_px": 30,
+  "criado_em": "2026-11-20T16:05:04.961206-03:00",
+  "codigo_config_sha256": {
+    "src/executar_avaliacao_final_adjudicada.py": "ea741ccc6166b14d6bc2ea4ea3da7f28f696e23e9fbeb9481b08e97076dc520a",
+    "src/exportar_referencia_adjudicada.py": "4bcad1267436e7cece960f64343e44c0aeede51b85e3d9dea3c96ccef7c0d443",
+    "src/detector_geometria.py": "43c528d35c54e50303d81db7ef5c3632e309c790ff649d5fe54771e1d47edb7d",
+    "src/detector_claros.py": "85d26e53506ab3e6393624ec971f9f5f5e0be1d3e1ed89ae27c9c83429dbf5fa",
+    "src/detector_classico.py": "bb40bcd12abcfc8b378a7a0d45376c544213126861cc89861e8a807eb46e9e60",
+    "src/avaliar_diagnostico.py": "12119ac75090c053b7b460a1886f9246e1fb433b4ebc4ca3774fc13b96d2bc4f",
+    "src/arquivos.py": "1cbf2cd3e4a9fa94a869edeb42089112ea7513343562df8ff9a561188e189aa0",
+    "src/restricoes_experimento.py": "98656d50a419fa783d2641b2f78f71a8c53ec4672e029928dea3668ec2fe1290",
+    "configs/claros_v2_geometria.json": "20e13c43c4dd5638296fc820cf98b559be6ebfd4932cea608d6dc3132f4bcee7",
+    "configs/detector_claros_v1.json": "7e25a7f58e120898a8f00ef6274a5e5fa076983a0f73ab52890ae1fffc96b898",
+    "requirements.txt": "b25e7377de498ad25e4a15c9a57ba4c7318e9639c36fecd9efa22597e5837f19"
+  },
+  "versoes": {
+    "python": "3.11.9",
+    "Pillow": "11.3.0",
+    "numpy": "2.4.2",
+    "opencv-python": "4.13.0.92"
+  },
+  "parametros_v2": {
+    "variante": "claros_v2_geometria",
+    "configuracao_segmentacao": "configs/detector_claros_v1.json",
+    "comprimento_min_px": 25,
+    "raio_interno_min_px": 5,
+    "centro": "centroide",
+    "tolerancia_diagnostica_px": 30
+  },
+  "parametros_segmentacao": {
+    "suavizacao_px": 3,
+    "fundo_px": 51,
+    "contraste_min": 12.0,
+    "abertura_px": 3,
+    "fechamento_px": 5,
+    "area_min_px": 25,
+    "area_max_px": 35000,
+    "alongamento_max": 4.5,
+    "ocupacao_min": 0.2,
+    "intervalos_hsv": [
+      {
+        "nome": "claros_experimental",
+        "min": [
+          0,
+          0,
+          160
+        ],
+        "max": [
+          179,
+          60,
+          255
+        ]
+      }
+    ],
+    "reconstruir_regioes": true,
+    "preencher_buracos": true
+  },
+  "manifesto_sha256": "8214cf13daad0d32a9c055c4fcae8afd67348f02b8a529dbe389f4a7dc35be01",
+  "particao_original_sha256": "093714fae26803dab13aa514e244e25b84dc1b43a672430e281cb3e918e23d2e",
+  "tipo_referencia_permitido": "referencia_humana_adjudicada",
+  "exige_validacao_orientador": false,
+  "politica_orientador_origem": "docs/preparacao_referencia_adjudicada_20261120.md, seção Bloqueios restantes, item 1",
+  "lock_anterior_sha256": "5bcb218830022615186cd0348e769e19a798296093dbcd11786d111d33d9f040",
+  "executor_anterior_sha256": "b7322f732d31fa675be5adb79ad739eb46d6a4500f6cee896619e1de7c1e8783",
+  "politica_autorizacao": "pesquisador_responsavel",
+  "protocolo_anterior_sha256": "19eee79abf2d3233688ef078305d7fce80fb4bc98d3274a9298f8c27c18df7ed"
+}

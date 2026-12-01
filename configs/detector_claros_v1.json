@@ -1,0 +1,16 @@
+{
+  "suavizacao_px": 3,
+  "fundo_px": 51,
+  "contraste_min": 12.0,
+  "abertura_px": 3,
+  "fechamento_px": 5,
+  "area_min_px": 25,
+  "area_max_px": 35000,
+  "alongamento_max": 4.5,
+  "ocupacao_min": 0.2,
+  "intervalos_hsv": [
+    {"nome": "claros_experimental", "min": [0, 0, 160], "max": [179, 60, 255]}
+  ],
+  "reconstruir_regioes": true,
+  "preencher_buracos": true
+}

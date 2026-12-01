@@ -1,0 +1,38 @@
+{
+  "versao": "v1_20261120",
+  "congelado_em": "2026-11-20T16:59:32.669501+00:00",
+  "tipo": "referencia_humana_adjudicada",
+  "criterio": "Somente ocorrências mantidas; IDs e coordenadas preservados; descartes excluídos; nenhuma previsão automática consultada.",
+  "regra_parciais": "Incluir parcialmente visíveis somente quando identificáveis como um bovino distinto; ponto no centro da parte visível. Casos incertos ficam pendentes.",
+  "anotacoes_iniciais_independentes": 2,
+  "revisores_adjudicacao": 1,
+  "imagens": 52,
+  "ocorrencias": 935,
+  "por_particao": {
+    "desenvolvimento": 739,
+    "teste": 196
+  },
+  "sha256_descritor_original": "5a1e2dfb3073b2dd10022329feccfbc61c5dafac48cd433bdbb0eb5fb2d620c9",
+  "arquivos_sha256": {
+    "auditoria.json": "1b132999bfc34ebfd6967fd1aab00e7ad164a9f3f5e73f2ecd9a68bb237864e6",
+    "fontes/configs/avaliacao_final_v2.lock.json": "5bcb218830022615186cd0348e769e19a798296093dbcd11786d111d33d9f040",
+    "fontes/dados/anotações/ground_truth.csv": "b536e86168e18316d2b32b375aade0a0d45ecc25a7b0326e4d8b10d1c268706b",
+    "fontes/dados/anotações/status_anotacoes.csv": "b6d5613e34ee2d114f4bd2d48d4112090b26fe90e53c6fa284b0db70661c24d8",
+    "fontes/dados/metadados/dataset.csv": "8214cf13daad0d32a9c055c4fcae8afd67348f02b8a529dbe389f4a7dc35be01",
+    "fontes/dados/metadados/particao_experimental.csv": "093714fae26803dab13aa514e244e25b84dc1b43a672430e281cb3e918e23d2e",
+    "fontes/dados/revisao_humana_local/armazenamento_ativo.json": "82de3268c39aa88fbf5c117a08edb1790f0bac4cf09280f7f7557737e9990cd8",
+    "fontes/dados/revisao_humana_local/revisao.json": "1f053547bb91e704538c54247c27381b56a239fd4b5ff60c25c7582a55c6f0b9",
+    "fontes/exportar_referencia_adjudicada.py": "4bcad1267436e7cece960f64343e44c0aeede51b85e3d9dea3c96ccef7c0d443",
+    "fontes/manifesto.json": "8d94b1e47061e4a368349d2f9f89556d2672ce923c955118cee04f62e2c38700",
+    "fontes/resultados/revisao_humana/concordancia_20261119/index.html": "8b36f96827de4423caaa0a25b53dbc6eca6bca1b1b5461fcd356a9685cea9b53",
+    "fontes/revisao.sqlite3": "f175f8f1ee3fc99c741c5c41c7d5a0d79ad5df3d8741a86a26b79ae1a3dc8c41",
+    "fontes/src/revisao_local.py": "18ae7c769c0dcb9566070fcf031d6fbe024745df904a7068d33d98dc88742e88",
+    "fontes/src/revisao_persistencia.py": "4a1aa6e339dc16dec61eccda50519b22bfcf94f5aa19418385001e98282957a9",
+    "fontes/src/revisao_rapida.js": "4bbdd9591239780f8eb776bf7e6e651dbcfc258aabfc87d2aba54d0eeeb90bd8",
+    "fontes/src/revisao_rapida.py": "cb8219ff65586e1d1a2078ff5e0c5f7a4372aa95db0907d402323a38003ff11d",
+    "ocorrencias_auditoria.json": "e3990cc47dafe8221930603904c320149d25e7f0633d7e6c74acac472dc555b8",
+    "pontos_referencia.csv": "bd745a66067c9baacfb0dead250d98193218a177d3c2f4d2fa1c61aa807e0d87",
+    "resumo_52_imagens.csv": "510451c29e647fb316e1758e578b7794a91eaa7196b4774ea96775b14eb6b16d",
+    "status_referencia.csv": "08f0adabd3fde1b45f4f2077f610d01c03249afb300829336257f66242116e2b"
+  }
+}

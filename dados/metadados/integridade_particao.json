@@ -1,0 +1,11 @@
+{
+  "originais_sha256": {
+    "dados/metadados/particao_final.csv": "862b08b1a69fc185a481d9590c6c0e418af7ef8625640ddf6eab8eaddce7af92",
+    "dados/metadados/particao_experimental.csv": "093714fae26803dab13aa514e244e25b84dc1b43a672430e281cb3e918e23d2e"
+  },
+  "publico_sha256": "e3f1041441290d8d130f7a8e2f5546c1b74472ac077f15956406dd5399a0d093",
+  "imagens": 52,
+  "desenvolvimento": 37,
+  "teste": 15,
+  "criterio": "Divisão temporal original. Independência espacial não comprovada (180 de 555 pares examinados)."
+}

@@ -1,0 +1,52 @@
+{
+  "validacao_associacao": "181 pares únicos, distância <=30 px; 196 referências e 202 detecções contabilizadas uma vez",
+  "contagens_exatas": [
+    "IMG_045",
+    "IMG_049",
+    "IMG_052"
+  ],
+  "supercontagem": 7,
+  "subcontagem": 5,
+  "fp_com_referencia_a_30px": 0,
+  "fn_com_deteccao_a_30px": 0,
+  "maiores_erros": [
+    {
+      "id_imagem": "IMG_038",
+      "contagem_manual": 11,
+      "contagem_automatica": 15,
+      "vp": 11,
+      "fp": 4,
+      "fn": 0,
+      "precisao": 0.7333333333333333,
+      "revocacao": 1.0,
+      "f1": 0.8461538461538461,
+      "erro_absoluto": 4
+    },
+    {
+      "id_imagem": "IMG_042",
+      "contagem_manual": 13,
+      "contagem_automatica": 17,
+      "vp": 13,
+      "fp": 4,
+      "fn": 0,
+      "precisao": 0.7647058823529411,
+      "revocacao": 1.0,
+      "f1": 0.8666666666666667,
+      "erro_absoluto": 4
+    },
+    {
+      "id_imagem": "IMG_048",
+      "contagem_manual": 12,
+      "contagem_automatica": 8,
+      "vp": 8,
+      "fp": 0,
+      "fn": 4,
+      "precisao": 1.0,
+      "revocacao": 0.6666666666666666,
+      "f1": 0.8,
+      "erro_absoluto": 4
+    }
+  ],
+  "gerado_em": "2026-11-20T19:08:44.441426+00:00",
+  "nova_inferencia": false
+}
